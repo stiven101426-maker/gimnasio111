@@ -1,0 +1,70 @@
+body {
+    background-color:rgba(53, 49, 48, 0.479);
+}
+
+
+.Encabezado{
+    background-color:black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:center;
+    color: #ffffff;
+    
+}
+.Slogan{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:larger;
+    text-align:center;
+text-decoration: underline;
+text-decoration-color: rgb(0, 0, 0);
+text-decoration-thickness: 2px;
+    
+    
+}
+
+    
+
+p {
+    color: #ffffff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+
+}
+h3 {
+    background-color:rgb(255, 255, 255);
+    display:inline-block
+}
+
+    li{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+.maquinas {
+    text-align:right
+}
+.contenedor{
+    display: flex;
+}
+li{
+    background-color: #333;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    text-decoration: underline;
+text-decoration-color: rgb(101, 101, 105);
+text-decoration-thickness: 2px;
+}
+.mensajefinal {
+
+    text-decoration-color: rgb(112, 112, 124);
+text-decoration-thickness: 2px;
+text-decoration: underline;
+text-align: center;
+}
